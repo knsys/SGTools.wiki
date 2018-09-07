@@ -1,5 +1,5 @@
 ***Changelog***
-```
+
 1. New design for the website, using steamgifts default theme as reference, since we all are used to it.
 2. Now we have a new tool to check if a user has activated all his wins.
 3. Buttons at top to change between tools, like steamgifts, and a button to steamgifts itself.
@@ -83,4 +83,3 @@
 81. "Steam is learning about this game" system
 82. Steam "Age check" bypass
 83. Steam "Age check" bypass when it asks for a concrete date instead of generic mature content
-```
