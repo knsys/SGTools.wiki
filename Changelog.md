@@ -83,3 +83,8 @@
 81. "Steam is learning about this game" system
 82. Steam "Age check" bypass
 83. Steam "Age check" bypass when it asks for a concrete date instead of generic mature content
+84. Full daily steam app price sync
+85. Html datasets for charts data
+86. Full sent/won giveaway cache for users
+87. skip_unvetted_apps from getOwnedGames Steam Api calll
+88. Now we use Steamgifts JSON pages
